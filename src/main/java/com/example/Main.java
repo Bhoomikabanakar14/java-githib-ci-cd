@@ -12,7 +12,11 @@ public class Main {
         System.out.println(defaultGreeting);
         String employeeId = createEmployeeId(45);
         System.out.println("Employee ID: " + employeeId);
-
+        
+        sayHello();
+    }
+     public static void sayHello() {
+        System.out.println("Hello from Bhoomika!");
     }
 
     /**
